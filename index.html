@@ -969,6 +969,53 @@
 
       <div class="publication-item">
         <div class="publication-thumbnail">
+          <video playsinline="" muted="" autoplay="" loop="" preload="metadata" poster="images/l2d-poster.jpg">
+            <source src="images/l2d.mp4" type="video/mp4">
+          </video>
+          <div class="publication-links">
+            <a class="pub-btn" href="https://an-axolotl.github.io/Language-Co-Design/" target="_blank">Project Page</a>
+            <a class="pub-btn" href="https://arxiv.org/abs/2612.06259" target="_blank">arXiv</a>
+            <button class="pub-btn" onclick="toggleDropdown(this, 'abstract-l2d')">Abstract <i class="fas fa-chevron-down"></i></button>
+            <button class="pub-btn" onclick="toggleDropdown(this, 'bibtex-l2d')">BibTeX <i class="fas fa-chevron-down"></i></button>
+          </div>
+        </div>
+        <div class="publication-content">
+          <div class="publication-title">
+            <a href="https://an-axolotl.github.io/Language-Co-Design/">Language to Co-Design (L2D): Towards Self Evolving Robots</a>
+          </div>
+          <div class="publication-authors">
+            <span class="author-me">Kehlani Fay</span>, <a href="https://tolley.eng.ucsd.edu/" target="_blank">Michael T. Tolley</a>, <a href="https://yswhynot.github.io/" target="_blank">Sha Yi</a>, <a href="https://xiaolonw.github.io/" target="_blank">Xiaolong Wang</a>
+          </div>
+          <div class="publication-venue">
+            arXiv preprint, 2026
+          </div>
+          <div class="publication-tldr">
+            <span class="tldr-label">TL;DR:</span>Robot co-design from language: a training-free framework that turns a prompt and a stock robot into an optimized body, controller, and 3D-printable parts across arms, grippers, hands, quadrupeds, and humanoids, deployed on real hardware.
+          </div>
+        </div>
+        <div class="publication-drops">
+          <div class="pub-dropdown" id="abstract-l2d">
+            <div class="pub-dropdown-inner">
+              Designing a robot requires expertise in both complex mechanics and control, and relies on slow cycles of guessing, prototyping, and testing to find where design and behavior align. This raises a fundamental question: can robot design be made as simple as describing what we want a robot to do? We present Language to Design (L2D), a training-free co-design framework that turns a prompt and a starting robot into an optimized design and controller, along with manufacturable parts. L2D introduces 1) prompt-to-design proposals grounded in measured physics, where language decides what to change and simulation decides how much; 2) a general co-design space across arms, grippers, hands, quadrupeds, and humanoids, spanning kinematics, motors, added joints, and continuous contact shapes; and 3) a training-free path from prompt to fabrication, in which added parts are optimized under simulated loads, 3D printed, and deployed on hardware. We demonstrate L2D on 15 tasks across five robot families, with two tasks on real hardware.
+            </div>
+          </div>
+          <div class="pub-dropdown" id="bibtex-l2d">
+            <div class="pub-dropdown-inner">
+<pre>@misc{fay2026l2d,
+  title={Language to Co-Design (L2D): Towards Self Evolving Robots},
+  author={Fay, Kehlani and Tolley, Michael T. and Yi, Sha and Wang, Xiaolong},
+  year={2026},
+  eprint={2612.06259},
+  archivePrefix={arXiv},
+  url={https://arxiv.org/abs/2612.06259}
+}</pre>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="publication-item">
+        <div class="publication-thumbnail">
           <video playsinline="" muted="" autoplay="" loop="" preload="metadata" poster="video-poster.jpg">
             <source src="video.mp4" type="video/mp4">
           </video>
